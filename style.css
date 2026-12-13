@@ -255,10 +255,31 @@ footer {
         padding: 5px 20px;
     }
 
-    nav a {
-        padding: 10px 18px;
-        margin: 6px 4px;
-    }
+    /* 手機版 NAV：三個選項水平並排 */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    margin: 20px auto;
+}
+
+nav a {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 2px;
+    margin: 0;
+    box-sizing: border-box;
+    text-align: center;
+    white-space: nowrap;
+    border-radius: 30px;
+}
+
+nav h3 {
+    font-size: 13px;
+    letter-spacing: 1px;
+}
 
     h2 {
         font-size: 32px;
